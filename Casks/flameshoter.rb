@@ -1,6 +1,6 @@
 cask "flameshoter" do
-  version "0.2.8"
-  sha256 "0050e9d776b8e120275e018a65213c91abc66bef1838d456ac7201eeb870c78b"
+  version "0.2.9"
+  sha256 "61be02656f356c68f7f52afdc025a69fef540f6a184004c78fa11d245708e496"
 
   url "https://github.com/Word2VecT/flameshoter/releases/download/v#{version}/Flameshoter-#{version}-macos-arm64.zip"
   name "Flameshoter"
